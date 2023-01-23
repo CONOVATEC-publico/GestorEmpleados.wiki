@@ -1,8 +1,5 @@
 Welcome to the GestorEmpleados wiki!
 
-**********************
-Diagrama de Clases
-*********************
 Versión 1:
 
 
